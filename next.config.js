@@ -6,13 +6,6 @@ const nextConfig = {
       bodySizeLimit: '50mb',
     },
   },
-  // Increase API route body size limit
-  api: {
-    bodyParser: {
-      sizeLimit: '50mb',
-    },
-    responseLimit: false,
-  },
 };
 
 module.exports = nextConfig;

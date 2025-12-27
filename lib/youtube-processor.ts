@@ -172,8 +172,8 @@ async function downloadAndProcessAudioFallback(
             .audioChannels(1)
             .audioFrequency(16000)
             .output(processedAudioPath)
-            .on('end', resolve)
-            .on('error', reject)
+            .on('end', () => resolve())
+            .on('error', (err: Error) => reject(err))
             .run();
     });
 

@@ -29,7 +29,8 @@ const captionCache = new Map<string, { data: CaptionResult; expires: number }>()
 // Clean up expired cache entries periodically
 function cleanupCache(): void {
     const now = Date.now();
-    for (const [key, value] of captionCache.entries()) {
+    const entries = Array.from(captionCache.entries());
+    for (const [key, value] of entries) {
         if (value.expires < now) {
             captionCache.delete(key);
         }

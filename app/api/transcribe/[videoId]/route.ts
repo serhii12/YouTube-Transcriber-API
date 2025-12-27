@@ -25,7 +25,7 @@ interface StatusResponse {
  * Returns diarized transcription with speaker labels when complete
  */
 export async function GET(
-    request: NextRequest,
+    _request: NextRequest,
     { params }: { params: Promise<{ videoId: string }> }
 ): Promise<NextResponse<StatusResponse>> {
     // Note: the param is named videoId in the route but it's actually the Trigger.dev run ID
