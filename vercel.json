@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "functions": {
+    "app/api/transcribe/route.ts": {
+      "maxDuration": 300,
+      "memory": 1024
+    }
+  },
+  "env": {
+    "OPENAI_API_KEY": "@openai-api-key"
+  }
+}
